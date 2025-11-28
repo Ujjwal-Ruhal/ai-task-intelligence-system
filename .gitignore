@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+models/classifier/
+models/vector_store/
+*.safetensors
+*.zip
